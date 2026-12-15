@@ -72,30 +72,62 @@ p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px;text-decorat
 .job .fig{font:700 46px/1 var(--head);letter-spacing:-.02em;color:var(--hot)}.job .fig span{display:block;font:400 15px/1.4 Figtree,system-ui,sans-serif;letter-spacing:0;color:var(--mut);margin-top:8px}
 .job .when{color:var(--mut);font-size:15px;margin:4px 0 14px}.job li{padding-left:20px;position:relative;margin-top:9px;max-width:64ch}.job li::before{content:"";position:absolute;left:0;top:.65em;width:9px;height:2px;background:var(--hot)}
 @media(min-width:680px){.job{grid-template-columns:190px minmax(0,1fr);gap:32px}}
-.early{border-top:1px solid var(--line);padding-top:26px;display:grid;gap:18px}.early div{display:grid;gap:2px}.early strong{font-weight:600}
-@media(min-width:680px){.early{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}}.early p{font-size:15px}
+.job h4{font:600 18px/1.3 var(--head);margin:24px 0 0}.job .when+h4{margin-top:0}.job .fig.sm{font-size:34px}
 </style>
 <section id="experience"><h2>Experience</h2><div class="jobs">
-<article class="job"><div class="fig">20,000+<span>orchestration jobs a day on the platform, at 99.9% uptime</span></div><div><h3>Aquera Labs</h3><div class="when">Engineering Manager, Dec 2020 – Mar 2026</div><ul>
-<li>Designed and built two products from scratch in Node.js on AWS: an access reviews engine, and Data Explorer, which compares HR and directory records to find bad identity data.</li>
+<article class="job"><div class="fig">20,000+<span>orchestration jobs a day on the platform, with 5,000+ concurrent workloads and 99.9% uptime</span></div><div><h3>Aquera Labs</h3><div class="when">Engineering Manager, Dec 2020 – Mar 2026. Multi-tenant identity orchestration SaaS.</div><h4>Products I designed and built</h4><ul>
+<li>Access reviews engine, where managers approve or reject what their people can access. Built from scratch in Node.js with DynamoDB, Redis and OpenSearch.</li>
+<li>Data Explorer, which compares HR and directory records to find bad identity data. Also designed and built from scratch.</li>
+<li>Role management engine with 15 APIs. The company later paused the feature.</li>
+<li>People task APIs on AWS Lambda and API Gateway.</li></ul><h4>Platform and integrations</h4><ul>
 <li>Shipped features and major fixes in the orchestration engine that runs every customer's provisioning jobs.</li>
-<li>Led a team of eight, including hiring, mentoring, sprint planning and quarterly OKRs.</li>
-<li>Directed the ML team behind a Bedrock RAG assistant that generates integration code, and wrote its metadata service myself.</li>
-<li>Set up CI/CD with Bitbucket Pipelines, which cut the release cycle by about 40%.</li></ul></div></article>
-<article class="job"><div class="fig">30M+<span>Smartfren subscribers served by the sales platform</span></div><div><h3>SinarMas Digital</h3><div class="when">Technology Leader, Oct 2019 – Dec 2020</div><ul>
-<li>Managed the move of a telecom sales and distribution platform from a legacy monolith to Java and Spring Boot microservices.</li>
-<li>Led 15 people across our own staff and a vendor, through two development leads and a QA lead.</li>
+<li>Applied leader election, bulkhead isolation and heartbeat monitoring from the platform framework in the products I built.</li>
+<li>Wrote a SCIM 2.0 filter parser from RFC 7644.</li>
+<li>Built connectors, including Homecare Homebase and ManageEngine ServiceDesk, on a SCIM and OpenAPI framework that supports 100+ identity sources such as Entra ID, Okta and Workday.</li>
+<li>Helped improve platform reliability by 70% through better observability and structured incident management.</li></ul><h4>AI and analytics</h4><ul>
+<li>Directed the ML team behind Aquera Assistant, a RAG tool on AWS Bedrock that generates integration code from plain-language prompts, and wrote its metadata service myself.</li>
+<li>Worked on an ML identity analytics pipeline covering group rules and organizational units.</li></ul><h4>Leadership and delivery</h4><ul>
+<li>Led a team of eight, covering hiring, mentoring, performance, architecture reviews and the technical roadmap.</li>
+<li>Ran two-week sprints with all stakeholders in planning, and reviewed team OKRs every quarter.</li>
+<li>Raised release velocity by 40% with Bitbucket Pipelines CI/CD, written design proposals and coding standards.</li></ul></div></article>
+<article class="job"><div class="fig">30M+<span>Smartfren subscribers served by the sales platform</span></div><div><h3>SinarMas Digital</h3><div class="when">Technology Leader, Oct 2019 – Dec 2020. Telecom, Indonesia.</div><ul>
+<li>Managed the move of Nusantara, a telecom sales and distribution platform for dealers and agents, from a legacy monolith to Java and Spring Boot microservices.</li>
+<li>Defined API contracts, service boundaries, data models and the security architecture for the new platform.</li>
+<li>Architected a music streaming app on microservices and event-driven design. It was later put on hold for other priorities.</li>
+<li>Led 15 people across our own staff and a vendor, through two development leads and a QA lead, with zero-downtime requirements.</li>
+<li>Set architecture standards for performance, scalability, resilience and security.</li>
 <li>Ran requirements workshops on site in Jakarta.</li></ul></div></article>
-<article class="job"><div class="fig">OEM<span>diagnostics tooling for Jaguar Land Rover</span></div><div><h3>KPIT</h3><div class="when">Software Architect, May 2018 – Aug 2019</div><ul>
+<article class="job"><div class="fig">OEM<span>diagnostics tooling for Jaguar Land Rover</span></div><div><h3>KPIT</h3><div class="when">Software Architect, May 2018 – Aug 2019. Automotive engineering software.</div><ul>
 <li>Designed a desktop tool that converts vehicle diagnostic data into the DEXT format used to troubleshoot faulty control units.</li>
-<li>Built with Electron, Angular, Spring Boot and MongoDB, with JUnit and Mockito tests.</li></ul></div></article>
-<article class="job"><div class="fig">25<span>engineers and QA at the client site</span></div><div><h3>Capgemini</h3><div class="when">Technical Manager, Oct 2016 – Apr 2018</div><ul>
-<li>Ran delivery for GE Healthcare with five senior developers and four senior QA engineers reporting to me, each with their own juniors.</li></ul></div></article>
-<article class="job"><div class="fig">300+<span>US banks on the core banking platform</span></div><div><h3>FIS Global</h3><div class="when">Development Supervisor, Dec 2011 – Oct 2016</div><ul>
-<li>Wrote the high-level and low-level designs for data-security projects, including encryption and tokenization of customer data.</li>
+<li>Worked across the Spring Boot backend, REST APIs, MongoDB and the Angular and Electron front end.</li>
+<li>Worked on single sign-on and secure login for global engineering teams.</li>
+<li>Wrote unit tests with JUnit and Mockito, with Jenkins for CI/CD.</li></ul></div></article>
+<article class="job"><div class="fig">25<span>engineers and QA at the client site</span></div><div><h3>Capgemini</h3><div class="when">Technical Manager, Oct 2016 – Apr 2018. Client: GE Healthcare.</div><ul>
+<li>Managed the team through five senior developers and four senior QA engineers, each with their own juniors.</li>
+<li>Owned project delivery, resource planning and stakeholder communication for enterprise Java work.</li>
+<li>Set architecture guidelines, coding standards and design reviews.</li>
+<li>Worked directly with client leadership to match technical decisions to business goals.</li>
+<li>Mentored engineers on technical quality and consistent delivery.</li></ul></div></article>
+<article class="job"><div class="fig">300+<span>US banks on the core banking platform</span></div><div><h3>FIS Global</h3><div class="when">Development Supervisor, Dec 2011 – Oct 2016. Core banking.</div><ul>
+<li>Led development of core banking features in a regulated, zero-defect environment.</li>
+<li>Built up offshore engineering teams, with coding standards, testing frameworks and delivery processes.</li>
+<li>Supervised five engineers and reviewed their OKRs every quarter.</li>
+<li>Wrote the high-level and low-level designs for data-security projects, including encryption and tokenization of data with Voltage.</li>
 <li>Fixed OWASP vulnerabilities found by HP Fortify and re-scanned each one to confirm the fix.</li>
-<li>Supervised a team of five in a regulated, zero-defect environment.</li></ul></div></article>
-<div class="early"><div><strong>CGI</strong><span class="mut">Lead Analyst, Jan – Dec 2011</span><p>Enterprise Java for banking and telecom.</p></div><div><strong>IBM</strong><span class="mut">Application Developer, Jul 2006 – Jan 2011</span><p>Java, Hibernate and SOAP services for UBI Banca and AT&amp;T.</p></div><div><strong>kenSemantics</strong><span class="mut">Associate Software Engineer, Sep 2002 – Jul 2006</span><p>Credit card application processing and Java Swing desktop apps.</p></div></div>
+<li>Worked on a customer rewards project using SOAP web services.</li>
+<li>Made JUnit testing and code reviews standard practice.</li></ul></div></article>
+<article class="job"><div class="fig">2011<span>enterprise Java for banking and telecom</span></div><div><h3>CGI</h3><div class="when">Lead Analyst, Jan 2011 – Dec 2011</div><ul>
+<li>Delivered enterprise Java solutions across banking and telecom.</li></ul></div></article>
+<article class="job"><div class="fig sm">4.5 years<span>building Java systems for banking and telecom clients</span></div><div><h3>IBM</h3><div class="when">Application Developer, Jul 2006 – Jan 2011. Clients: UBI Banca and AT&amp;T.</div><ul>
+<li>Designed large Java and Hibernate applications, and led module design and implementation.</li>
+<li>Built SOAP web services for AT&amp;T, as both provider and consumer.</li>
+<li>Improved performance through Hibernate tuning, query tuning and better database design.</li>
+<li>Introduced JUnit tests and coding standards, and integrated middleware.</li></ul></div></article>
+<article class="job"><div class="fig sm">First job<span>where I learned the trade, across four projects</span></div><div><h3>kenSemantics</h3><div class="when">Associate Software Engineer, Sep 2002 – Jul 2006</div><ul>
+<li>CCAPS, a credit card application processing system. I wrote business rules and tested it.</li>
+<li>Client+, a salon management desktop app. I built its Java Swing screens for appointments, purchases and client records.</li>
+<li>Project Tracking System, a web app with role-based access. I worked on the interface and testing.</li>
+<li>A five-phase intranet linking a factory ERP to order tracking, call centres and work orders. I fixed bugs.</li></ul></div></article>
 </div></section>
 <style>
 .proj{padding:44px 0 0}.proj+.proj{margin-top:44px;border-top:1px solid var(--line)}
@@ -132,8 +164,10 @@ dialog img{flex:1;min-height:0;width:100%;object-fit:contain;padding:16px}dialog
 <div><dt>Languages and frameworks</dt><dd>Java, Node.js, JavaScript, Python, SQL, Spring Boot, Express, Hibernate, Angular</dd></div>
 <div><dt>AWS</dt><dd>Lambda, API Gateway, DynamoDB, SQS, S3, Elastic Beanstalk, OpenSearch, Bedrock</dd></div>
 <div><dt>Data and messaging</dt><dd>Kafka, Redis, PostgreSQL, MongoDB, Oracle, SQL Server</dd></div>
-<div><dt>Identity</dt><dd>SCIM 2.0, user provisioning and lifecycle, access reviews, role-based access, HR-to-directory reconciliation</dd></div>
-<div><dt>Delivery</dt><dd>Bitbucket Pipelines, Jenkins, JUnit, Mockito, HP Fortify, incident management</dd></div>
+<div><dt>Identity</dt><dd>SCIM 2.0, OpenAPI integrations, Entra ID and Okta provisioning, user lifecycle, access reviews, role-based access, HR-to-directory reconciliation</dd></div>
+<div><dt>Delivery</dt><dd>Bitbucket Pipelines, Jenkins, Git, Agile, JUnit, Mockito, HP Fortify, OWASP, incident management, SLAs and SLOs</dd></div>
+<div><dt>Architecture</dt><dd>Distributed systems, microservices, event-driven design, multi-tenant SaaS, high-level and low-level design</dd></div>
+<div><dt>AI</dt><dd>AWS Bedrock, retrieval-augmented generation, MCP servers, AI coding tools</dd></div>
 <div><dt>Leadership</dt><dd>Hiring, mentoring, architecture reviews, roadmaps, OKRs, vendor and client management</dd></div>
 </dl></section>
 <section id="contact" class="cta"><h2>Hiring for a platform or identity team?</h2><p>Email me about the role and I'll send my resume.</p>
