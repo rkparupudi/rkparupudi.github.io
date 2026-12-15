@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Rajanikanth Parupudi</title>
+<meta name="claude:search" content="Personal portfolio of an engineering manager in Bengaluru with 23 years in software. Shows work history, open-source projects with screenshots, skills and contact details. Opens with a live SCIM filter parser visitors can type into. Dark plum page with a fixed profile column beside scrolling content.">
+<meta name="description" content="Engineering manager in Bengaluru. 23 years across identity, core banking and telecom platforms.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1b1120;--panel:#281a2f;--line:#443049;--ink:#f6eef4;--mut:#c3b1c4;--hot:#ff9270;--cool:#a9d4f5;--head:"Familjen Grotesk",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:28px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--head);line-height:1.08;margin:0;text-wrap:balance}h2{font-size:34px;font-weight:600}h3{font-size:25px;font-weight:600}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px;text-decoration-color:var(--hot)}ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--hot);outline-offset:3px;border-radius:4px}button,input{font:inherit;color:inherit}button{cursor:pointer}
+.mut{color:var(--mut)}section{padding-top:88px}section>.mut{margin-top:12px}
+.page{max-width:1280px;margin:auto;padding:0 max(16px,4vw);display:grid;grid-template-columns:minmax(0,1fr)}
+@media(min-width:1000px){.page{grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:72px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<style>
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:var(--hot);color:#1b1120;padding:10px;z-index:9}
+.rail{padding-top:40px;display:flex;flex-direction:column;gap:20px}
+.rail h1{font-size:clamp(40px,5vw,52px);font-weight:700;letter-spacing:-.02em}.role{font:600 21px/1.3 var(--head);color:var(--hot)}
+.open{display:flex;gap:10px;align-items:baseline;color:var(--mut);font-size:15px}.open::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--hot)}
+.rail nav{display:flex;flex-wrap:wrap;gap:0 20px}.rail nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;color:var(--mut)}
+.rail nav a:hover,.rail nav a.on{color:var(--ink)}.links{display:flex;flex-wrap:wrap;gap:4px 20px}.links a{min-height:44px;display:inline-flex;align-items:center}
+@media(min-width:1000px){.rail{position:sticky;top:0;height:100vh;padding-block:56px 32px;overflow-y:auto}.rail nav{flex-direction:column;margin-top:14px}.rail nav a{min-height:38px}
+.rail nav a::before{content:"";width:22px;height:2px;background:var(--line);margin-right:14px;transition:width .2s,background .2s}.rail nav a.on::before{width:44px;background:var(--hot)}.links{margin-top:auto}}
+@media(min-width:1000px) and (max-height:640px){.rail{padding-block:32px 20px;gap:14px}.rail nav{margin-top:0}.rail nav a{min-height:32px}}
+</style>
+<a class="skip" href="#experience">Skip to content</a>
+<div class="page">
+<header class="rail">
+<h1>Rajanikanth Parupudi</h1>
+<div class="role">Engineering manager for platforms, identity and distributed systems</div>
+<p>23 years in software, from core banking to telecom to multi-tenant SaaS. I lead teams and still write code.</p>
+<div class="open">Open to engineering leadership and senior hands-on roles. Bengaluru, India.</div>
+<nav aria-label="Sections"><a href="#parser">Try the parser</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div class="links"><a href="https://github.com/rkparupudi">GitHub</a><a href="https://linkedin.com/in/rajanikanth-parupudi-1652a51a5">LinkedIn</a><a href="#contact">Email</a></div>
+</header>
+<main>
+<style>
+#parser{padding-top:40px}@media(min-width:1000px){#parser{padding-top:56px}}
+.demo{background:var(--panel);border-radius:14px;padding:clamp(16px,3vw,28px);margin-top:24px}
+.demo label{display:block;font-weight:600;margin-bottom:8px}.demo input{width:100%;height:50px;padding:0 14px;font:16px var(--mono);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+.pre{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.pre button{min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:none;font-size:15px}.pre button:hover{border-color:var(--hot)}.pre button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#tree{min-height:236px;margin:22px 0 14px;overflow-x:auto;display:flex;align-items:center}#tree>ul{margin:auto}
+#tree ul{display:flex;justify-content:center}#tree ul ul{padding-top:22px;position:relative}#tree ul ul::before{content:"";position:absolute;top:0;left:50%;height:11px;border-left:2px solid var(--line)}
+#tree li{position:relative;padding:0 7px;display:flex;flex-direction:column;align-items:center}
+#tree ul ul>li::before{content:"";position:absolute;top:-11px;left:0;right:0;border-top:2px solid var(--line)}#tree ul ul>li:first-child::before{left:50%}#tree ul ul>li:last-child::before{right:50%}
+#tree ul ul>li::after{content:"";position:absolute;top:-11px;height:11px;left:50%;border-left:2px solid var(--line)}
+#tree b{font:600 17px var(--head);background:var(--hot);color:#1b1120;border-radius:7px;padding:7px 14px;white-space:nowrap}
+#tree i{font:400 14px/1.4 var(--mono);background:#3a2742;border-radius:7px;padding:9px 11px;white-space:nowrap}#tree i em{font-style:normal;color:var(--hot)}#tree i s{text-decoration:none;color:var(--cool)}
+.err{margin:auto;font:15px/1.6 var(--mono);color:var(--hot);white-space:pre}
+#hits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}@media(min-width:560px){#hits{grid-template-columns:repeat(3,minmax(0,1fr))}}#hits li{padding:11px 13px;border-radius:8px;border:1px solid var(--line);color:var(--mut);font-size:14px;line-height:1.4;transition:background .25s,color .25s}
+#hits li strong{display:block;font-size:16px}#hits li.y{background:var(--cool);color:#142230;border-color:var(--cool)}
+.note{font-size:14px;color:var(--mut);margin-top:14px}
+</style>
+<section id="parser">
+<h2>I wrote a SCIM filter parser from the RFC. Try one.</h2>
+<p class="mut">Identity systems use these filters to ask each other for users. At Aquera I built the parser that turns them into a syntax tree, working from RFC 7644. Edit the filter and watch the tree and the matching users change.</p>
+<div class="demo">
+<label for="q">Filter</label><input id="q" spellcheck="false" autocomplete="off" autocapitalize="off" value='active eq true and (title co "engineer" or userType eq "Contractor")'>
+<div class="pre" id="pre"></div>
+<div id="tree" aria-live="polite" tabindex="0" aria-label="Syntax tree"></div>
+<ul id="hits"></ul>
+<p class="note">A small version written for this page, with made-up users. It is not Aquera's code.</p>
+</div></section>
+<style>
+.job{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:34px 0;border-top:1px solid var(--line)}.jobs{margin-top:32px}
+.job .fig{font:700 46px/1 var(--head);letter-spacing:-.02em;color:var(--hot)}.job .fig span{display:block;font:400 15px/1.4 Figtree,system-ui,sans-serif;letter-spacing:0;color:var(--mut);margin-top:8px}
+.job .when{color:var(--mut);font-size:15px;margin:4px 0 14px}.job li{padding-left:20px;position:relative;margin-top:9px;max-width:64ch}.job li::before{content:"";position:absolute;left:0;top:.65em;width:9px;height:2px;background:var(--hot)}
+@media(min-width:680px){.job{grid-template-columns:190px minmax(0,1fr);gap:32px}}
+.early{border-top:1px solid var(--line);padding-top:26px;display:grid;gap:18px}.early div{display:grid;gap:2px}.early strong{font-weight:600}
+@media(min-width:680px){.early{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}}.early p{font-size:15px}
+</style>
+<section id="experience"><h2>Experience</h2><div class="jobs">
+<article class="job"><div class="fig">20,000+<span>orchestration jobs a day on the platform, at 99.9% uptime</span></div><div><h3>Aquera Labs</h3><div class="when">Engineering Manager, Dec 2020 – Mar 2026</div><ul>
+<li>Designed and built two products from scratch in Node.js on AWS: an access reviews engine, and Data Explorer, which compares HR and directory records to find bad identity data.</li>
+<li>Shipped features and major fixes in the orchestration engine that runs every customer's provisioning jobs.</li>
+<li>Led a team of eight, including hiring, mentoring, sprint planning and quarterly OKRs.</li>
+<li>Directed the ML team behind a Bedrock RAG assistant that generates integration code, and wrote its metadata service myself.</li>
+<li>Set up CI/CD with Bitbucket Pipelines, which cut the release cycle by about 40%.</li></ul></div></article>
+<article class="job"><div class="fig">30M+<span>Smartfren subscribers served by the sales platform</span></div><div><h3>SinarMas Digital</h3><div class="when">Technology Leader, Oct 2019 – Dec 2020</div><ul>
+<li>Managed the move of a telecom sales and distribution platform from a legacy monolith to Java and Spring Boot microservices.</li>
+<li>Led 15 people across our own staff and a vendor, through two development leads and a QA lead.</li>
+<li>Ran requirements workshops on site in Jakarta.</li></ul></div></article>
+<article class="job"><div class="fig">OEM<span>diagnostics tooling for Jaguar Land Rover</span></div><div><h3>KPIT</h3><div class="when">Software Architect, May 2018 – Aug 2019</div><ul>
+<li>Designed a desktop tool that converts vehicle diagnostic data into the DEXT format used to troubleshoot faulty control units.</li>
+<li>Built with Electron, Angular, Spring Boot and MongoDB, with JUnit and Mockito tests.</li></ul></div></article>
+<article class="job"><div class="fig">25<span>engineers and QA at the client site</span></div><div><h3>Capgemini</h3><div class="when">Technical Manager, Oct 2016 – Apr 2018</div><ul>
+<li>Ran delivery for GE Healthcare with five senior developers and four senior QA engineers reporting to me, each with their own juniors.</li></ul></div></article>
+<article class="job"><div class="fig">300+<span>US banks on the core banking platform</span></div><div><h3>FIS Global</h3><div class="when">Development Supervisor, Dec 2011 – Oct 2016</div><ul>
+<li>Wrote the high-level and low-level designs for data-security projects, including encryption and tokenization of customer data.</li>
+<li>Fixed OWASP vulnerabilities found by HP Fortify and re-scanned each one to confirm the fix.</li>
+<li>Supervised a team of five in a regulated, zero-defect environment.</li></ul></div></article>
+<div class="early"><div><strong>CGI</strong><span class="mut">Lead Analyst, Jan – Dec 2011</span><p>Enterprise Java for banking and telecom.</p></div><div><strong>IBM</strong><span class="mut">Application Developer, Jul 2006 – Jan 2011</span><p>Java, Hibernate and SOAP services for UBI Banca and AT&amp;T.</p></div><div><strong>kenSemantics</strong><span class="mut">Associate Software Engineer, Sep 2002 – Jul 2006</span><p>Credit card application processing and Java Swing desktop apps.</p></div></div>
+</div></section>
+<style>
+.proj{padding:44px 0 0}.proj+.proj{margin-top:44px;border-top:1px solid var(--line)}
+.gal{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:24px}.gal button{padding:0;border:0;background:#fff;border-radius:10px;overflow:hidden;aspect-ratio:16/10;display:block}.gal button:first-child{grid-column:1/-1;aspect-ratio:16/9}
+.gal img{width:100%;height:100%;object-fit:cover;object-position:0 0;display:block;transition:transform .35s}.gal button:hover img{transform:scale(1.025)}
+@media(min-width:680px){.gal{grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr}.gal button:first-child{grid-column:1;grid-row:1/3;aspect-ratio:auto}}
+.gal.two{grid-template-rows:none}.gal.two button{grid-column:1/-1;aspect-ratio:16/9}@media(min-width:680px){.gal.two{grid-template-columns:1.55fr 1fr}.gal.two button,.gal.two button:first-child{grid-column:auto;grid-row:1;aspect-ratio:auto;height:300px}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px;margin:22px 0}.facts b{display:block;font:700 32px/1.1 var(--head);color:var(--cool)}.facts span{font-size:15px;color:var(--mut);display:block;line-height:1.4;margin-top:4px}
+.proj h3{font-size:30px;margin-bottom:10px}.tags{color:var(--mut);font-size:15px;margin-top:14px}
+details{margin-top:14px}summary{min-height:44px;display:flex;align-items:center;gap:10px;font-weight:600;cursor:pointer;list-style:none;width:fit-content}summary::-webkit-details-marker{display:none}summary::before{content:"+";font:600 24px/1 var(--head);color:var(--hot);width:16px}details[open] summary::before{content:"–"}
+details li{padding:12px 0;border-top:1px solid var(--line);max-width:70ch}details li strong{display:block}
+.go{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:8px}.go a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+.more{margin-top:60px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.more a{background:var(--panel);border-radius:12px;padding:20px;text-decoration:none;display:block}.more a:hover{background:#34223d}.more strong{font:600 21px var(--head);display:block;margin-bottom:6px}.more span{color:var(--mut);font-size:15px;display:block}
+</style>
+<section id="projects"><h2>Projects</h2><p class="mut">Open-source work from late 2026, built with AI coding tools. Each is a learning or portfolio project, not a product in use, and each README says how to run it.</p>
+<div id="list"></div>
+<div class="more">
+<a href="https://github.com/rkparupudi/inkwarden-mcp"><strong>Inkwarden</strong><span>An MCP server that scans a document for malware, personal data and prompt injection before an AI agent reads it. If a check can't run, it quarantines. 33 tests.</span></a>
+<a href="https://github.com/rkparupudi/woof"><strong>Woof</strong><span>A pet-care platform of 12 services in Java, Go, Node.js and Python, with a mobile app and an admin portal.</span></a>
+<a href="https://github.com/rkparupudi/tallyprime-mcp"><strong>TallyPrime MCP</strong><span>Read-only access to TallyPrime accounts for Claude. Tested against a mock server so far, not a live install.</span></a>
+</div></section>
+<style>
+.skills{display:grid;gap:22px 36px;margin-top:36px}@media(min-width:680px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}.skills dt{font:600 19px var(--head);margin-bottom:4px}.skills dd{margin:0;color:var(--mut)}#about p+p{margin-top:14px}#about h2{margin-bottom:18px}
+.cta{background:var(--hot);color:#1b1120;border-radius:14px;padding:clamp(24px,4vw,44px);margin-top:88px;scroll-margin-top:28px}.cta h2{font-size:clamp(30px,4vw,42px)}.cta p{margin:14px 0 24px}.cta .mail{font:600 clamp(17px,2.6vw,24px) var(--head);overflow-wrap:anywhere}
+.cta div{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}.cta button{min-height:46px;padding:0 20px;border:0;border-radius:8px;background:#1b1120;color:#fff;font-weight:600}.cta a{text-decoration-color:#1b1120}.cta :focus-visible{outline-color:#1b1120}
+footer{padding:36px 0 48px;color:var(--mut);font-size:15px}
+dialog{border:0;padding:0;background:#120a16;color:var(--ink);width:100vw;height:100dvh;max-width:none;max-height:none}dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#120a16}
+dialog img{flex:1;min-height:0;width:100%;object-fit:contain;padding:16px}dialog div{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 16px 18px;justify-content:center}dialog p{flex:1 1 260px}dialog button{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:none}
+</style>
+<section id="about"><h2>About</h2>
+<p>I spent 18 years working mainly in Java before moving to Node.js and AWS in 2020. Most of that time went into systems other people depend on daily, such as bank cores, telecom sales platforms and the jobs that create and remove people's accounts.</p>
+<p>As a manager I stay close to the code: reviews, design discussions and the hard customer issues. I hold an M.Tech from NIT Calicut.</p>
+<dl class="skills">
+<div><dt>Languages and frameworks</dt><dd>Java, Node.js, JavaScript, Python, SQL, Spring Boot, Express, Hibernate, Angular</dd></div>
+<div><dt>AWS</dt><dd>Lambda, API Gateway, DynamoDB, SQS, S3, Elastic Beanstalk, OpenSearch, Bedrock</dd></div>
+<div><dt>Data and messaging</dt><dd>Kafka, Redis, PostgreSQL, MongoDB, Oracle, SQL Server</dd></div>
+<div><dt>Identity</dt><dd>SCIM 2.0, user provisioning and lifecycle, access reviews, role-based access, HR-to-directory reconciliation</dd></div>
+<div><dt>Delivery</dt><dd>Bitbucket Pipelines, Jenkins, JUnit, Mockito, HP Fortify, incident management</dd></div>
+<div><dt>Leadership</dt><dd>Hiring, mentoring, architecture reviews, roadmaps, OKRs, vendor and client management</dd></div>
+</dl></section>
+<section id="contact" class="cta"><h2>Hiring for a platform or identity team?</h2><p>Email me about the role and I'll send my resume.</p>
+<div><a class="mail" href="mailto:rajanikanth.parupudi@outlook.com">rajanikanth.parupudi@outlook.com</a><button id="copy" type="button">Copy email</button></div></section>
+<footer>© 2026 Rajanikanth Parupudi</footer>
+</main></div>
+<dialog id="box" aria-label="Project image"><img id="big" alt=""><div><p id="cap"></p><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button><button id="shut" type="button">Close</button></div></dialog>
+<script>
+{
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+/* ---- projects ---- */
+const G='https://github.com/rkparupudi/';
+const P=[
+{n:'Identity Workbench',t:'Compares an HR export with Okta and Entra ID accounts and lists what is wrong, such as a leaver who can still sign in. It also decodes SAML, JWT and SCIM payloads and names the check that fails.',
+ im:[['idw-report','Audit report from a run on synthetic data'],['idw-web','Web app for running an audit']],
+ f:[['130','passing tests'],['41 of 41','seeded login faults named first'],['0 of 3,951','automatic matches wrong, on synthetic data']],
+ d:[['Rules decide, not the model','Every finding comes from a named Python rule. The optional AI model only suggests column mappings and writes summaries.'],['Uncertain matches go to a person','Fuzzy matches between 70 and 90 land in a review queue instead of being guessed.'],['Known limit','The missing-account rule is the weakest, at 83.9% precision. SAML signatures are detected but not verified.']],
+ g:'Python, FastAPI, Streamlit, SQLite, MCP',l:[['Code',G+'identity-workbench']]},
+{n:'Kafka Payments',t:'Scores each payment for fraud as it arrives, then posts approved ones to a double-entry ledger, without paying twice when a message is redelivered.',
+ im:[['kafka-arch','Full target design. The repo builds the core path, from payment API to ledger.'],['kafka-seq','One approved payment, step by step']],
+ f:[['4','Spring Boot services'],['3 windows','of payment velocity: 1 minute, 1 hour, 24 hours'],['2 entries','posted for every approved payment, in one transaction']],
+ d:[['No lost or phantom events','The payment and its outgoing event are saved in one database transaction, using the outbox pattern.'],['Redelivery is harmless','The ledger keeps a primary key per processed payment, so a repeated message adds nothing.'],['Bad messages step aside','After retries with backoff, a poison message moves to a dead-letter topic and the queue keeps flowing.']],
+ g:'Java 21, Spring Boot 3, Kafka Streams, PostgreSQL, Redis',l:[['Code',G+'kafka-payments']]},
+{n:'BiteBox',t:'A food ordering platform where an order placed on a phone appears live on the restaurant’s dashboard. Customers, restaurant owners and admins each get their own view.',
+ im:[['bb-owner','A new order arriving on the restaurant’s live board'],['bb-track','Live order tracking for the customer'],['bb-mobile','The same platform on Android and iOS']],
+ f:[['1 API','behind the website, Android and iOS apps'],['46','API tests on real PostgreSQL and Redis'],['3 roles','customer, restaurant owner, admin']],
+ d:[['One path for every status change','A single function checks the rules, locks the row and writes the history. If a customer cancels as the restaurant accepts, exactly one wins.'],['Closed by default','Every route needs a token unless it is marked public, so a forgotten annotation can’t expose data.'],['Cleans up after itself','Unpaid orders expire after 30 minutes, and rejected paid orders are refunded automatically.']],
+ g:'TypeScript, NestJS, React, React Native, PostgreSQL, Redis, Stripe',l:[['API code',G+'bitebox-api'],['Web code',G+'bitebox-web'],['Mobile code',G+'bitebox-mobile']]},
+{n:'Stackline',t:'A free site that teaches system design by animating it. You step through a running system, break it in a live lab, then take a short quiz.',
+ im:[['st-home','Home page with a running request path'],['st-rate','Rate limiting lesson'],['st-agent','Multi-agent orchestration lesson']],
+ f:[['30','system design lessons'],['7','AI agent design lessons'],['No build step','plain HTML, CSS and JavaScript']],
+ d:[['Its own animation engine','Each diagram is SVG driven by a small script, with captions matched to every step.'],['Simplified on purpose','The diagrams are teaching models, so check product details against current documentation.']],
+ g:'JavaScript, SVG, GitHub Pages',l:[['Live site','https://rkparupudi.github.io/stackline/'],['Code',G+'stackline']]},
+{n:'Design Patterns Polyglot',t:'The same pattern written four ways, so you can compare how Java, Node.js, Python and Go each solve it. Covers the 23 classic patterns and 18 for distributed systems.',
+ im:[],f:[['41','patterns'],['164','implementations, each with its own tests'],['4','languages checked on every push']],
+ d:[['Completeness is enforced','A script fails the build if any pattern is missing a language, a test or its README.'],['Almost no dependencies','Java, Node.js and Go use nothing external. Python needs only pytest.']],
+ g:'Java, Node.js, Python, Go, GitHub Actions',l:[['Code',G+'design-patterns-polyglot']]}];
+$('#list').innerHTML=P.map((p,i)=>`<article class="proj">${p.im.length?`<div class="gal${p.im.length==2?' two':''}">${p.im.map((m,j)=>`<button type="button" data-p="${i}" data-j="${j}" aria-label="Enlarge: ${esc(m[1])}"><img src="img/${m[0]}.webp" alt="${esc(m[1])}" ${i?'loading="lazy"':''}></button>`).join('')}</div>`:''}<h3>${p.n}</h3><p>${p.t}</p><div class="facts">${p.f.map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join('')}</div><p class="tags">${p.g}</p><details><summary>Design decisions</summary><ul>${p.d.map(d=>`<li><strong>${d[0]}</strong><span class="mut">${d[1]}</span></li>`).join('')}</ul></details><div class="go">${p.l.map(l=>`<a href="${l[1]}" aria-label="${p.n}: ${l[0]}">${l[0]}</a>`).join('')}</div></article>`).join('');
+/* ---- image viewer ---- */
+const box=$('#box');let cp=0,cj=0;
+const show=()=>{const a=P[cp].im;cj=(cj+a.length)%a.length;$('#big').src='img/'+a[cj][0]+'.webp';$('#big').alt=a[cj][1];$('#cap').textContent=a[cj][1]};
+$('#list').addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(b){cp=+b.dataset.p;cj=+b.dataset.j;show();box.showModal()}});
+$('#prev').onclick=()=>{cj--;show()};$('#next').onclick=()=>{cj++;show()};$('#shut').onclick=()=>box.close();
+box.addEventListener('keydown',e=>{if(e.key=='ArrowLeft'){cj--;show()}if(e.key=='ArrowRight'){cj++;show()}});
+/* ---- SCIM filter: RFC 7644 section 3.4.2.2 ---- */
+const OPS=['eq','ne','co','sw','ew','gt','ge','lt','le'];
+function lex(s){const r=/\s*(?:("(?:[^"\\]|\\.)*")|([()[\]])|(-?\d+(?:\.\d+)?)(?![\w.:-])|([A-Za-z$][\w.:$-]*))/y,o=[];let i=0;
+ while(s.slice(i).trim()){r.lastIndex=i;const m=r.exec(s);if(!m)throw{at:i+s.slice(i).search(/\S/),msg:'Unexpected character'};i=r.lastIndex;o.push({v:m[1]||m[2]||m[3]||m[4],k:m[1]?'str':m[2]?'br':m[3]?'num':'word',at:i-(m[1]||m[2]||m[3]||m[4]).length})}return o}
+function parse(s){const T=lex(s);let i=0,depth=0;const low=()=>T[i]&&T[i].k!='str'?T[i].v.toLowerCase():'',fail=m=>{throw{at:T[i]?T[i].at:s.length,msg:m}};
+ const need=c=>{if(low()!=c)fail('Expected '+c);i++};
+ const or=()=>{if(++depth>40)fail('Too deeply nested');let a=and();while(low()=='or'){i++;a={o:'or',c:[a,and()]}}depth--;return a};
+ const and=()=>{let a=term();while(low()=='and'){i++;a={o:'and',c:[a,term()]}}return a};
+ const term=()=>{if(low()=='not'){i++;need('(');const a=or();need(')');return{o:'not',c:[a]}}
+  if(low()=='('){i++;const a=or();need(')');return a}
+  if(!T[i]||T[i].k!='word'||/^(and|or)$/.test(low()))fail('Expected an attribute name');const p=T[i++].v;
+  if(low()=='['){i++;const a=or();need(']');return{o:'each',p,c:[a]}}
+  const op=low();if(op=='pr'){i++;return{p,op}}if(!OPS.includes(op))fail('Expected an operator, such as eq or co');i++;
+  const t=T[i];if(!t)fail('Expected a value');let v;
+  if(t.k=='str'){try{v=JSON.parse(t.v)}catch{fail('Invalid string')}}else if(t.k=='num')v=+t.v;else if(/^(true|false|null)$/.test(t.v))v=JSON.parse(t.v);else fail('Text values need double quotes');
+  i++;return{p,op,v}};
+ const a=or();if(i<T.length)fail('Expected and, or, or the end');return a}
+const prop=(x,k)=>{if(x==null||typeof x!='object')return;const f=Object.keys(x).find(y=>y.toLowerCase()==k.toLowerCase());return f?x[f]:undefined};
+const vals=(u,p)=>p.split('.').reduce((a,k)=>a.flatMap(x=>{const v=prop(x,k);return v===undefined?[]:Array.isArray(v)?v:[v]}),[u]);
+const one=(a,op,b)=>{if(a&&typeof a=='object')a=a.value;if(typeof a=='string')a=a.toLowerCase();if(typeof b=='string')b=b.toLowerCase();
+ if(op=='eq')return a===b;if(typeof a!=typeof b||typeof a=='boolean'||a==null)return false;
+ if(op=='gt')return a>b;if(op=='ge')return a>=b;if(op=='lt')return a<b;if(op=='le')return a<=b;
+ return typeof a=='string'&&(op=='co'?a.includes(b):op=='sw'?a.startsWith(b):a.endsWith(b))};
+const test=(n,u)=>n.o=='or'?n.c.some(c=>test(c,u)):n.o=='and'?n.c.every(c=>test(c,u)):n.o=='not'?!test(n.c[0],u):n.o=='each'?vals(u,n.p).some(x=>test(n.c[0],x)):n.op=='pr'?vals(u,n.p).some(x=>x!==''&&x!=null):n.op=='ne'?!vals(u,n.p).some(x=>one(x,'eq',n.v)):vals(u,n.p).some(x=>one(x,n.op,n.v));
+const mk=(userName,title,userType,active,work,home)=>({userName,title,userType,active,emails:[{type:'work',value:work},...(home?[{type:'home',value:home}]:[])]});
+const U=[mk('asha','Software engineer','Employee',true,'asha@example.com'),mk('bruno','Designer','Contractor',true,'bruno@studio.example'),mk('chen','Data engineer','Employee',false,'chen@example.com'),mk('divya',undefined,'Contractor',true,'divya@example.com','divya@home.example'),mk('emeka','Finance lead','Employee',true,'emeka@example.com'),mk('farah','QA engineer','Contractor',false,'farah@studio.example')];
+const PRE=[['Active engineers or contractors',$('#q').value],['Work email',"emails[type eq \"work\" and value ew \"@example.com\"]"],['No title','not (title pr)'],['Inactive','active eq false'],['With a mistake','title eq engineer']];
+const draw=n=>`<li>${n.o?`<b>${n.o=='each'?esc(n.p)+'[ ]':n.o}</b><ul>${n.c.map(draw).join('')}</ul>`:`<i>${esc(n.p)} <em>${n.op}</em>${n.op=='pr'?'':` <s>${esc(JSON.stringify(n.v))}</s>`}</i>`}</li>`;
+const q=$('#q');
+function run(){let n=null;try{if(!q.value.trim())throw{at:0,msg:'Type a filter'};n=parse(q.value);$('#tree').innerHTML='<ul>'+draw(n)+'</ul>'}
+ catch(e){if(e.at===undefined)throw e;const from=Math.max(0,e.at-18);$('#tree').innerHTML='<div class="err"></div>';$('.err').textContent=q.value.slice(from,e.at+14)+'\n'+' '.repeat(e.at-from)+'^\n'+e.msg}
+ $('#hits').innerHTML=U.map(u=>{const y=n&&test(n,u);return`<li class="${y?'y':''}"><strong>${u.userName}</strong>${u.title||'No title'}<br>${u.userType}, ${u.active?'active':'inactive'}<br>${y?'Match':'No match'}</li>`}).join('');
+ $('#pre').innerHTML=PRE.map((p,i)=>`<button type="button" data-i="${i}" aria-pressed="${p[1]==q.value}">${p[0]}</button>`).join('')}
+q.addEventListener('input',run);$('#pre').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const i=b.dataset.i;q.value=PRE[i][1];run();$(`#pre [data-i="${i}"]`).focus()}});run();
+/* ---- copy and nav ---- */
+$('#copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('rajanikanth.parupudi@outlook.com');b.textContent='Copied'}catch{b.textContent='Select the address to copy'}setTimeout(()=>b.textContent='Copy email',2000)};
+const secs=[...document.querySelectorAll('main section')],nav=[...document.querySelectorAll('.rail nav a')];
+const mark=()=>{const end=innerHeight+scrollY>=document.documentElement.scrollHeight-40;let c=secs[0];for(const s of secs)if(s.getBoundingClientRect().top<innerHeight*.4)c=s;if(end)c=secs.at(-1);nav.forEach(a=>a.classList.toggle('on',a.hash=='#'+c.id))};
+addEventListener('scroll',mark,{passive:true});mark();
+}
+</script></body></html>
